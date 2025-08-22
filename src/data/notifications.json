@@ -1,0 +1,5 @@
+[
+  { "id": "n1", "title": "Booking Approved", "message": "Seminar Hall A approved for 23 Aug, 9–11.", "status": "approved", "date": "2025-08-22" },
+  { "id": "n2", "title": "Booking Pending", "message": "Conference Hall B pending approval for 24 Aug, 11–1.", "status": "pending", "date": "2025-08-22" },
+  { "id": "n3", "title": "Booking Rejected", "message": "Auditorium booking rejected due to schedule clash.", "status": "rejected", "date": "2025-08-21" }
+]

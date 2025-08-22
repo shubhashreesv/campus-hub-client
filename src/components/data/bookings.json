@@ -1,0 +1,5 @@
+[
+    { "id": "b1", "hallId": "hall-a", "date": "2025-08-23", "slot": "09-11", "purpose": "Guest Lecture", "strength": 80 },
+    { "id": "b2", "hallId": "hall-b", "date": "2025-08-24", "slot": "11-13", "purpose": "Department Meeting", "strength": 25 },
+    { "id": "b3", "hallId": "auditorium", "date": "2025-08-25", "slot": "14-16", "purpose": "Cultural Practice", "strength": 150 }
+]

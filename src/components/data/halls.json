@@ -1,0 +1,5 @@
+[
+    { "id": "hall-a", "name": "Seminar Hall A", "location": "Block 1, Floor 2", "capacity": 120, "color": "#2563EB" },
+    { "id": "hall-b", "name": "Conference Hall B", "location": "Block 2, Floor 1", "capacity": 80, "color": "#1E40AF" },
+    { "id": "auditorium", "name": "Main Auditorium", "location": "Central Building", "capacity": 400, "color": "#3B82F6" }
+]
